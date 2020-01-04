@@ -83,10 +83,17 @@ https://blogs.nasa.gov/stationreport/
 
  
 **FORUMS**
-
 Reddit
 https://www.reddit.com/r/ISS/
 
+**MISC**
+Heaven's Above (Be sure to set your location)
+https://www.heavens-above.com/
+
+Wikipedia
+https://en.wikipedia.org/wiki/International_Space_Station
+
 Needed: Curated twitter feed of ISS-related accounts.
+Needed: Curated list of most active/relevant ISS-related discussion forums
 
 Post suggestions for other resources as issues at https://github.com/DeafScribe/ISSKit/issues
