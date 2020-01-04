@@ -71,7 +71,6 @@ CosmosPlus Live
 http://www.cosmosplus.com/live
 
 
-
 **ACTIVITIES**
 
 ISS Blog
@@ -79,6 +78,7 @@ https://blogs.nasa.gov/spacestation/
 
 ISS On-Orbit Status
 https://blogs.nasa.gov/stationreport/
+
 
 **FORUMS**
 Reddit
