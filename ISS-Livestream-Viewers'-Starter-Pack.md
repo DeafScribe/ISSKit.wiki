@@ -4,6 +4,7 @@ A curated selection of bookmarks and resources.
 Best experienced on a desktop system with a large HD screen.
 Choose what works for you and create your own bookmark set.
 
+
 **VIEWING**
 
 OrbTrack - lushly colored global tracking map
@@ -23,6 +24,7 @@ http://www.satflare.com/iss/?q=25544
 
 Google Earth
 https://earth.google.com/web/
+
 
 
 **CONDITIONS**
@@ -72,6 +74,7 @@ http://spacedashboard.com/
 
 CosmosPlus Live
 http://www.cosmosplus.com/live
+
 
 
 **ACTIVITIES**
