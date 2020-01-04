@@ -12,7 +12,7 @@ http://www.lizard-tail.com/isana/tracking/
 The ISS Livestream - set HD to highest level your system can run.
 https://www.ustream.tv/channel/iss-hdev-payload
 
-2dn Livestream camera
+2nd Livestream camera
 https://www.ustream.tv/channel/live-iss-stream
 
 ISS Interactive 3D Visualization
