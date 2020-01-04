@@ -18,7 +18,7 @@ https://www.ustream.tv/channel/live-iss-stream
 ISS Interactive 3D Visualization
 https://www.heavens-above.com/ISS_3D.aspx?lat=38.895&lng=-77.03667&loc=Washington&alt=11&tz=EST
 
-Satflare with Viewing angle - set Track cam to Front. Livestream view is roughly within space bounded by the bright green line, red line and the white line around the blue circle. (The other Track cam settings no longer work)
+Satflare with Viewing angle - set Track cam to Front. Livestream view is roughly within space bounded by the bright green line, red line and the white line around the blue circle. (The other Track cam settings are for cameras no longer in use)
 http://www.satflare.com/iss/?q=25544
 
 Google Earth
