@@ -89,4 +89,4 @@ https://www.reddit.com/r/ISS/
 
 Needed: Curated twitter feed of ISS-related accounts.
 
-Post suggestions for other resources as issues at https://github.com/DeafScribe/ISSKit
+Post suggestions for other resources as issues at https://github.com/DeafScribe/ISSKit/issues
