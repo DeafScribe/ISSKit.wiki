@@ -98,6 +98,9 @@ https://blogs.nasa.gov/stationreport/
 Reddit
 https://www.reddit.com/r/ISS/
 
+Twitter
+@Space_Station
+
 **MISC**
 
 Heaven's Above (Be sure to set your location)
@@ -106,13 +109,23 @@ https://www.heavens-above.com/
 Wikipedia
 https://en.wikipedia.org/wiki/International_Space_Station
 
-ISS Tracking Pointer
-https://github.com/gradyh/ISS-Tracking-Pointer
+ISS Tracking Pointers
+https://practical.engineering/blog/2016/1/20/international-space-station-orbit-tracker-and-pointer
+https://www.instructables.com/id/International-Space-Station-TrackerPointer/
 https://www.youtube.com/watch?v=sIE0mcOGnms
+https://github.com/gradyh/ISS-Tracking-Pointer
 https://www.sparkfun.com/actobotics
 
-Needed: Curated twitter feed of ISS-related accounts.
+ISSOT
+https://ieiuniumlux.github.io/ISSOT/
 
+The Thing Pointer
+https://www.youtube.com/watch?v=9uxs_4G7Sfo
+
+ISS Pointer
+https://www.youtube.com/watch?v=LfG7TiT8JGg
+
+Needed: Curated twitter list of ISS-related accounts.
 Needed: Curated list of most active/relevant ISS-related discussion forums
 
 Post suggestions for other resources as issues at https://github.com/DeafScribe/ISSKit/issues
