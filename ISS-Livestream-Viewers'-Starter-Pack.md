@@ -72,6 +72,17 @@ http://spacedashboard.com/
 CosmosPlus Live
 http://www.cosmosplus.com/live
 
+ISS Live
+https://isslive.com/displays/index.html
+
+**Viewing Tips**
+
+- A minimist monitoring mode for the ISS is split between two browser tabs; the livestream and the tracking map. 
+- Orbtrack settings (look for the gear) include a 'hybrid' map view that adds labels for ground features. Zoom down to see them.
+- Let the livestream run full screen when you're otherwise occupied. Sometimes you won't know what you're seeing or where it's at. That's ok. Enjoy it as it is.
+- Eventually you'll begin anticipating passes. You'll see the ISS is heading towards a place of interest and you'll want to watch. But - is it clear or cloudy?
+- That's where the weather satellite view links come in. The Himawari and GOES satellites offer incredibly sharp images that are updated every 10 minutes. Google Earth can also give you a quick scan of near real-time global cloud cover.
+
  
 **ACTIVITIES**
 
@@ -83,15 +94,22 @@ https://blogs.nasa.gov/stationreport/
 
  
 **FORUMS**
+
 Reddit
 https://www.reddit.com/r/ISS/
 
 **MISC**
+
 Heaven's Above (Be sure to set your location)
 https://www.heavens-above.com/
 
 Wikipedia
 https://en.wikipedia.org/wiki/International_Space_Station
+
+ISS Tracking Pointer
+https://github.com/gradyh/ISS-Tracking-Pointer
+https://www.youtube.com/watch?v=sIE0mcOGnms
+https://www.sparkfun.com/actobotics
 
 Needed: Curated twitter feed of ISS-related accounts.
 Needed: Curated list of most active/relevant ISS-related discussion forums
